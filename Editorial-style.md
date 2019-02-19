@@ -43,7 +43,7 @@ Write in a friendly, yet professional tone.  Pantheon is "Fast, Proven, Innovati
 
 The preferred font at Pantheon is Futura Medium and Open Sans. Body font should always use Open Sans.
 
-The best practice is to limit the amount of fonts used in a document and remain consistent throughout the entire document.
+The best practice is to limit the number of fonts used in a document and remain consistent throughout the entire document.
 
 
 ### User Interface Images/Screenshots
